@@ -1,2 +1,2 @@
 # Kipen-releases
-Instaladores de Kipen: las apps instaladas se actualizan desde estos releases.
+Link: https://drive.google.com/file/d/1YujoT5BADuZrApIMqUI-WgiksTAZuDkK/view?usp=sharing
